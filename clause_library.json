@@ -1,0 +1,841 @@
+{
+  "version": "1.0.0",
+  "product": "Contract Clause Highlighter",
+  "total_clauses": 50,
+  "clauses": [
+    {
+      "id": "ip_001",
+      "name": "Broad IP Assignment",
+      "category": "intellectual_property",
+      "risk_level": "high",
+      "keywords": [
+        "all intellectual property",
+        "assign all rights",
+        "work made for hire",
+        "worldwide irrevocable",
+        "all inventions",
+        "all work product",
+        "perpetual royalty-free",
+        "assigns to client all"
+      ],
+      "plain_english": "You give up ownership of everything you create \u2014 including things you built before this contract.",
+      "why_risky": "This can strip you of rights to your own tools, frameworks, or processes you bring into the project. If it says 'all work product,' it may even cover ideas you had independently.",
+      "fair_alternative": "Ownership transfers only for deliverables specifically listed in this agreement. Pre-existing IP and general tools/frameworks remain the property of the contractor.",
+      "severity_score": 95
+    },
+    {
+      "id": "ip_002",
+      "name": "Work Made for Hire",
+      "category": "intellectual_property",
+      "risk_level": "high",
+      "keywords": [
+        "work made for hire",
+        "work-for-hire",
+        "work for hire"
+      ],
+      "plain_english": "The law treats the client as the legal author of everything you create, as if you never made it.",
+      "why_risky": "Under US copyright law, 'work made for hire' means you have zero copyright. You can't use it in your portfolio without permission, and you may not be able to reference it at all.",
+      "fair_alternative": "Client receives a full license to use the deliverables. Contractor retains the right to display the work in their portfolio.",
+      "severity_score": 90
+    },
+    {
+      "id": "ip_003",
+      "name": "Moral Rights Waiver",
+      "category": "intellectual_property",
+      "risk_level": "high",
+      "keywords": [
+        "waive moral rights",
+        "waiver of moral rights",
+        "waives any moral"
+      ],
+      "plain_english": "You give up the right to be credited for your work and to object if it's altered in ways that damage your reputation.",
+      "why_risky": "A client could modify your design, put it in a context you find harmful, and you'd have no legal recourse.",
+      "fair_alternative": "Contractor retains the right to attribution and to object to distortions of the work that would damage their professional reputation.",
+      "severity_score": 75
+    },
+    {
+      "id": "ip_004",
+      "name": "Portfolio Rights Denied",
+      "category": "intellectual_property",
+      "risk_level": "medium",
+      "keywords": [
+        "may not display",
+        "cannot use in portfolio",
+        "no right to display",
+        "shall not reference",
+        "not disclose the existence"
+      ],
+      "plain_english": "You're forbidden from showing this work in your portfolio, even as a reference.",
+      "why_risky": "Your portfolio is how you get future work. Being unable to show a major project can seriously hurt your career.",
+      "fair_alternative": "Contractor may display completed work in their portfolio unless client requests confidentiality in writing within 30 days of delivery.",
+      "severity_score": 60
+    },
+    {
+      "id": "ip_005",
+      "name": "Pre-Existing IP Captured",
+      "category": "intellectual_property",
+      "risk_level": "high",
+      "keywords": [
+        "all prior inventions",
+        "background IP",
+        "pre-existing intellectual property",
+        "prior work",
+        "all materials developed prior"
+      ],
+      "plain_english": "The client claims ownership over tools, code, or creative assets you built before this contract started.",
+      "why_risky": "You could lose rights to a library, template, or framework you've been using across multiple clients for years.",
+      "fair_alternative": "IP assignment applies only to work created specifically for this engagement. All pre-existing tools and materials remain the contractor's property.",
+      "severity_score": 92
+    },
+    {
+      "id": "pay_001",
+      "name": "Net-90 Payment Terms",
+      "category": "payment",
+      "risk_level": "high",
+      "keywords": [
+        "net 90",
+        "net-90",
+        "90 days from invoice",
+        "ninety (90) days"
+      ],
+      "plain_english": "You won't get paid for 3 months after submitting your invoice.",
+      "why_risky": "Net-90 is designed for large enterprise vendors with cash reserves. For freelancers, it can cause serious cash flow problems.",
+      "fair_alternative": "Payment due within 14 days (Net-14) or 30 days (Net-30) of invoice.",
+      "severity_score": 85
+    },
+    {
+      "id": "pay_002",
+      "name": "Net-60 Payment Terms",
+      "category": "payment",
+      "risk_level": "medium",
+      "keywords": [
+        "net 60",
+        "net-60",
+        "60 days from invoice",
+        "sixty (60) days"
+      ],
+      "plain_english": "You won't get paid for 2 months after submitting your invoice.",
+      "why_risky": "Two months is a long time to wait, especially on large projects. This is negotiable in most cases.",
+      "fair_alternative": "Net-30 or Net-14 is standard for freelance engagements.",
+      "severity_score": 65
+    },
+    {
+      "id": "pay_003",
+      "name": "No Late Payment Penalty",
+      "category": "payment",
+      "risk_level": "medium",
+      "keywords": [
+        "no interest on late",
+        "no penalty for late",
+        "payment disputes shall be resolved"
+      ],
+      "plain_english": "If the client pays late, there's no consequence \u2014 giving them no incentive to pay on time.",
+      "why_risky": "Without a late fee, clients may deprioritize your invoice indefinitely.",
+      "fair_alternative": "Invoices unpaid after the due date accrue interest at 1.5% per month until paid.",
+      "severity_score": 55
+    },
+    {
+      "id": "pay_004",
+      "name": "Ownership Transfers Before Payment",
+      "category": "payment",
+      "risk_level": "high",
+      "keywords": [
+        "upon delivery",
+        "upon completion",
+        "upon acceptance",
+        "immediately upon",
+        "title shall pass upon"
+      ],
+      "plain_english": "The client gets your work the moment you deliver it \u2014 even before they pay.",
+      "why_risky": "Once they have the files, your leverage is gone. Always retain ownership until payment clears.",
+      "fair_alternative": "All rights and deliverables transfer to client only upon receipt of full payment.",
+      "severity_score": 88
+    },
+    {
+      "id": "pay_005",
+      "name": "Unlimited Revisions",
+      "category": "payment",
+      "risk_level": "high",
+      "keywords": [
+        "unlimited revisions",
+        "as many revisions",
+        "revisions until satisfied",
+        "until client approval",
+        "until client is satisfied"
+      ],
+      "plain_english": "The client can request changes indefinitely, with no cap.",
+      "why_risky": "This is how projects triple in scope without extra pay. One indecisive client can turn a 2-week project into 4 months.",
+      "fair_alternative": "This agreement includes up to [X] rounds of revisions. Additional revisions billed at $[rate]/hour.",
+      "severity_score": 80
+    },
+    {
+      "id": "pay_006",
+      "name": "No Kill Fee",
+      "category": "payment",
+      "risk_level": "high",
+      "keywords": [
+        "may terminate at any time",
+        "may terminate without cause",
+        "terminate for convenience",
+        "with or without cause",
+        "immediately upon notice"
+      ],
+      "plain_english": "The client can cancel the project at any point and owe you nothing for work already done.",
+      "why_risky": "If a client cancels mid-project, you lose all the time you invested and may have turned down other work.",
+      "fair_alternative": "Upon cancellation, client owes a kill fee equal to [25\u201350%] of the remaining contract value plus payment for all work completed.",
+      "severity_score": 87
+    },
+    {
+      "id": "pay_007",
+      "name": "Conditional Payment (Approval-Based)",
+      "category": "payment",
+      "risk_level": "high",
+      "keywords": [
+        "upon client approval",
+        "subject to client satisfaction",
+        "if client approves",
+        "contingent upon",
+        "only if accepted"
+      ],
+      "plain_english": "You only get paid if the client decides they're happy with the work \u2014 which they define.",
+      "why_risky": "This gives the client total control over whether you get paid at all, regardless of whether you met the agreed scope.",
+      "fair_alternative": "Payment is due upon delivery of work meeting the agreed specifications, regardless of subjective preference.",
+      "severity_score": 90
+    },
+    {
+      "id": "comp_001",
+      "name": "Non-Compete Clause",
+      "category": "competition",
+      "risk_level": "high",
+      "keywords": [
+        "non-compete",
+        "noncompete",
+        "not compete",
+        "shall not engage",
+        "shall not work for",
+        "will not provide services to"
+      ],
+      "plain_english": "You're barred from working with competitors of this client for a period of time after the contract ends.",
+      "why_risky": "In a small industry, this can effectively stop you from working. Many are unenforceable, but fighting them costs money.",
+      "fair_alternative": "Remove entirely, or limit to: Contractor will not directly solicit [Client]'s existing customers for [90 days] post-engagement.",
+      "severity_score": 88
+    },
+    {
+      "id": "comp_002",
+      "name": "Exclusivity Clause",
+      "category": "competition",
+      "risk_level": "high",
+      "keywords": [
+        "exclusively for client",
+        "shall not provide",
+        "may not work with",
+        "exclusive services",
+        "sole and exclusive"
+      ],
+      "plain_english": "You can only work for this client \u2014 no other clients \u2014 during the contract period.",
+      "why_risky": "Unless the pay is enough to replace all your income, exclusivity is a financial trap. You're giving up other revenue streams.",
+      "fair_alternative": "Remove entirely, or limit to: Contractor will not work with direct competitors in [specific niche] during the active engagement.",
+      "severity_score": 85
+    },
+    {
+      "id": "comp_003",
+      "name": "Non-Solicitation Clause",
+      "category": "competition",
+      "risk_level": "medium",
+      "keywords": [
+        "non-solicitation",
+        "nonsolicitation",
+        "shall not solicit",
+        "will not hire",
+        "will not recruit",
+        "will not engage"
+      ],
+      "plain_english": "You can't recruit the client's employees or contractors after the engagement.",
+      "why_risky": "Reasonable if narrow, but broad versions can stop you from even hiring someone who approaches you.",
+      "fair_alternative": "Contractor will not directly solicit [Client]'s employees for [12 months] after the engagement ends.",
+      "severity_score": 45
+    },
+    {
+      "id": "liab_001",
+      "name": "One-Sided Indemnification",
+      "category": "liability",
+      "risk_level": "high",
+      "keywords": [
+        "indemnify and hold harmless",
+        "indemnify client",
+        "defend and indemnify",
+        "indemnification",
+        "hold client harmless"
+      ],
+      "plain_english": "If the client gets sued for anything connected to this project, you pay their legal costs.",
+      "why_risky": "An overly broad indemnity clause can make you liable for things entirely outside your control, including the client's own mistakes.",
+      "fair_alternative": "Indemnification is mutual and limited to damages directly caused by the indemnifying party's own negligence or breach.",
+      "severity_score": 82
+    },
+    {
+      "id": "liab_002",
+      "name": "Unlimited Liability",
+      "category": "liability",
+      "risk_level": "high",
+      "keywords": [
+        "unlimited liability",
+        "no limit on damages",
+        "any and all damages",
+        "consequential damages",
+        "loss of profits",
+        "loss of revenue"
+      ],
+      "plain_english": "If something goes wrong, the client can sue you for any amount, including lost profits.",
+      "why_risky": "A $5,000 project could expose you to millions in claimed losses. Always cap your liability.",
+      "fair_alternative": "Contractor's total liability under this agreement shall not exceed the total fees paid in the 3 months prior to the claim.",
+      "severity_score": 90
+    },
+    {
+      "id": "liab_003",
+      "name": "No Liability Cap",
+      "category": "liability",
+      "risk_level": "high",
+      "keywords": [
+        "shall be liable for all",
+        "fully liable",
+        "entirely responsible for all losses"
+      ],
+      "plain_english": "There's no ceiling on how much you could owe if something goes wrong.",
+      "why_risky": "Without a cap, a single dispute can be financially devastating.",
+      "fair_alternative": "Liability capped at total contract value.",
+      "severity_score": 88
+    },
+    {
+      "id": "conf_001",
+      "name": "Overly Broad NDA",
+      "category": "confidentiality",
+      "risk_level": "medium",
+      "keywords": [
+        "all information",
+        "any information",
+        "confidential information includes all",
+        "everything disclosed",
+        "any and all information"
+      ],
+      "plain_english": "Everything you learn about the client is confidential forever \u2014 including publicly available information.",
+      "why_risky": "A badly drafted NDA can stop you from ever discussing the industry, skills you learned, or even that you worked with this client.",
+      "fair_alternative": "Confidentiality applies only to non-public business information explicitly marked as confidential, and expires after 2 years.",
+      "severity_score": 55
+    },
+    {
+      "id": "conf_002",
+      "name": "Perpetual Confidentiality",
+      "category": "confidentiality",
+      "risk_level": "medium",
+      "keywords": [
+        "in perpetuity",
+        "forever confidential",
+        "no expiration",
+        "indefinitely",
+        "without time limit"
+      ],
+      "plain_english": "You're bound by this NDA forever with no end date.",
+      "why_risky": "Information that's industry-standard or publicly available shouldn't require a lifetime of secrecy.",
+      "fair_alternative": "Confidentiality obligations expire 2\u20133 years after the contract ends, or when the information becomes publicly known.",
+      "severity_score": 50
+    },
+    {
+      "id": "conf_003",
+      "name": "Non-Disparagement Clause",
+      "category": "confidentiality",
+      "risk_level": "medium",
+      "keywords": [
+        "non-disparagement",
+        "shall not disparage",
+        "will not make negative statements",
+        "refrain from making",
+        "no negative comments"
+      ],
+      "plain_english": "You can't say anything negative about the client \u2014 ever \u2014 even if they treat you badly.",
+      "why_risky": "This can prevent you from warning other freelancers about a bad client, or leaving an honest review.",
+      "fair_alternative": "Make it mutual: neither party will make disparaging public statements about the other.",
+      "severity_score": 50
+    },
+    {
+      "id": "ctrl_001",
+      "name": "Unilateral Amendment Right",
+      "category": "contract_control",
+      "risk_level": "high",
+      "keywords": [
+        "reserves the right to modify",
+        "may amend at any time",
+        "may update these terms",
+        "may change terms",
+        "sole discretion to modify"
+      ],
+      "plain_english": "The client can change the terms of this contract whenever they want without your consent.",
+      "why_risky": "You could agree to one thing and find the terms changed mid-project.",
+      "fair_alternative": "This agreement may only be amended with written consent from both parties.",
+      "severity_score": 92
+    },
+    {
+      "id": "ctrl_002",
+      "name": "Contract Assignment (Without Consent)",
+      "category": "contract_control",
+      "risk_level": "medium",
+      "keywords": [
+        "may assign this agreement",
+        "may transfer this agreement",
+        "successors and assigns",
+        "without contractor consent"
+      ],
+      "plain_english": "The client can hand your contract to another company \u2014 like if they get acquired \u2014 without asking you.",
+      "why_risky": "You might end up working for a company you never agreed to work for, under management with different expectations.",
+      "fair_alternative": "Neither party may assign this agreement without written consent from the other party.",
+      "severity_score": 60
+    },
+    {
+      "id": "ctrl_003",
+      "name": "Automatic Renewal",
+      "category": "contract_control",
+      "risk_level": "medium",
+      "keywords": [
+        "automatically renew",
+        "auto-renew",
+        "shall renew automatically",
+        "unless notice is given",
+        "unless cancelled in writing"
+      ],
+      "plain_english": "This contract renews itself automatically unless you remember to cancel it in time.",
+      "why_risky": "Easy to miss the cancellation window and get locked into another term you didn't intend.",
+      "fair_alternative": "Contract renews only upon written agreement by both parties before the renewal date.",
+      "severity_score": 55
+    },
+    {
+      "id": "ctrl_004",
+      "name": "Termination Without Cause (Client Only)",
+      "category": "contract_control",
+      "risk_level": "high",
+      "keywords": [
+        "terminate for convenience",
+        "terminate without cause",
+        "terminate at will",
+        "terminate upon [X] days notice"
+      ],
+      "plain_english": "The client can end the contract at any time for any reason.",
+      "why_risky": "Without a kill fee or payment for work done, you're left with nothing for the time you've invested.",
+      "fair_alternative": "Either party may terminate with 30 days written notice. Upon termination, client pays for all completed work plus a kill fee of 25% of remaining contract value.",
+      "severity_score": 78
+    },
+    {
+      "id": "ctrl_005",
+      "name": "Client Approval as Acceptance",
+      "category": "contract_control",
+      "risk_level": "medium",
+      "keywords": [
+        "deemed accepted if no response",
+        "acceptance by silence",
+        "no response constitutes acceptance",
+        "failure to respond",
+        "automatically accepted"
+      ],
+      "plain_english": "If the client doesn't respond to your deliverable, it's automatically considered approved.",
+      "why_risky": "This sounds good but can also work against you \u2014 clients may claim they never actually approved.",
+      "fair_alternative": "Client has [5\u201310] business days to review and provide written feedback. Failure to respond constitutes acceptance.",
+      "severity_score": 40
+    },
+    {
+      "id": "disp_001",
+      "name": "Mandatory Arbitration",
+      "category": "dispute_resolution",
+      "risk_level": "medium",
+      "keywords": [
+        "binding arbitration",
+        "mandatory arbitration",
+        "shall be settled by arbitration",
+        "arbitration instead of court",
+        "waive right to jury trial"
+      ],
+      "plain_english": "If there's a dispute, you can't take them to court \u2014 you must go through a private arbitration process.",
+      "why_risky": "Arbitration often favors repeat clients (large companies) over one-time users (freelancers). It can also be expensive.",
+      "fair_alternative": "Either party may pursue disputes through small claims court or mediation before mandatory arbitration.",
+      "severity_score": 60
+    },
+    {
+      "id": "disp_002",
+      "name": "Class Action Waiver",
+      "category": "dispute_resolution",
+      "risk_level": "medium",
+      "keywords": [
+        "class action waiver",
+        "waive right to class",
+        "no class arbitration",
+        "individual basis only"
+      ],
+      "plain_english": "You give up the right to join a group lawsuit against this client.",
+      "why_risky": "If many freelancers are being wronged by the same client, you can't join forces.",
+      "fair_alternative": "Remove or limit to arbitration context only.",
+      "severity_score": 45
+    },
+    {
+      "id": "disp_003",
+      "name": "Unfavorable Governing Law",
+      "category": "dispute_resolution",
+      "risk_level": "medium",
+      "keywords": [
+        "governed by the laws of",
+        "jurisdiction of",
+        "courts of",
+        "venue shall be"
+      ],
+      "plain_english": "Any legal dispute must be handled in a specific state or country \u2014 potentially thousands of miles from you.",
+      "why_risky": "If the client is in Delaware and you're in California, you'd have to travel (or hire a local attorney) to pursue a claim.",
+      "fair_alternative": "Disputes resolved in the jurisdiction where the contractor is located, or via remote arbitration.",
+      "severity_score": 50
+    },
+    {
+      "id": "scope_001",
+      "name": "Vague Deliverable Definition",
+      "category": "scope",
+      "risk_level": "high",
+      "keywords": [
+        "as needed",
+        "as required",
+        "such other services",
+        "and any other tasks",
+        "related services",
+        "additional deliverables as agreed"
+      ],
+      "plain_english": "The contract doesn't clearly define what you're supposed to deliver.",
+      "why_risky": "Vague scope is the #1 cause of project disputes. 'As needed' is unlimited work for fixed pay.",
+      "fair_alternative": "Deliverables are explicitly listed in Exhibit A. Any additional work requires a signed change order.",
+      "severity_score": 85
+    },
+    {
+      "id": "scope_002",
+      "name": "Scope Creep Language",
+      "category": "scope",
+      "risk_level": "high",
+      "keywords": [
+        "reasonable requests",
+        "similar tasks",
+        "as reasonably requested",
+        "other duties as assigned",
+        "related work as directed"
+      ],
+      "plain_english": "The client can ask for 'reasonable' extra work beyond what was agreed \u2014 and they define what's reasonable.",
+      "why_risky": "Small additions pile up. This language lets clients expand the project without paying more.",
+      "fair_alternative": "All work beyond the defined scope requires a written change order and additional compensation.",
+      "severity_score": 80
+    },
+    {
+      "id": "scope_003",
+      "name": "Undefined Acceptance Criteria",
+      "category": "scope",
+      "risk_level": "medium",
+      "keywords": [
+        "to client's satisfaction",
+        "client's sole discretion",
+        "as determined by client",
+        "meets client's standards",
+        "client's reasonable satisfaction"
+      ],
+      "plain_english": "Whether you've done your job is entirely up to the client's opinion.",
+      "why_risky": "Without objective criteria, a client can always say they're not satisfied and withhold payment.",
+      "fair_alternative": "Deliverables are accepted when they meet the specifications in Exhibit A. Client must provide specific written feedback for any rejection.",
+      "severity_score": 70
+    },
+    {
+      "id": "scope_004",
+      "name": "No Change Order Process",
+      "category": "scope",
+      "risk_level": "medium",
+      "keywords": [
+        "verbal instructions",
+        "as directed by",
+        "instructions from",
+        "at the direction of",
+        "upon request"
+      ],
+      "plain_english": "There's no process for handling changes to the project scope in writing.",
+      "why_risky": "Verbal changes lead to disputes about what was agreed. Always get scope changes in writing.",
+      "fair_alternative": "Any changes to scope must be documented in a written change order signed by both parties before work begins.",
+      "severity_score": 65
+    },
+    {
+      "id": "emp_001",
+      "name": "Employee Control Language",
+      "category": "employment_status",
+      "risk_level": "high",
+      "keywords": [
+        "report to",
+        "must work from",
+        "work hours of",
+        "must be available",
+        "daily check-in",
+        "under the supervision of",
+        "as directed by manager"
+      ],
+      "plain_english": "The contract treats you like an employee \u2014 controlling when and where you work.",
+      "why_risky": "This can trigger employee misclassification. You'd have employee obligations (taxes, benefits) without employee rights.",
+      "fair_alternative": "Contractor determines the method, manner, and means of completing the work. Only the result is specified.",
+      "severity_score": 78
+    },
+    {
+      "id": "emp_002",
+      "name": "No Subcontractor Rights",
+      "category": "employment_status",
+      "risk_level": "medium",
+      "keywords": [
+        "may not subcontract",
+        "shall not delegate",
+        "personal services only",
+        "no third parties",
+        "contractor personally"
+      ],
+      "plain_english": "You must do all the work yourself \u2014 you can't hire help or delegate.",
+      "why_risky": "This limits your ability to scale or bring in specialists for tasks outside your skillset.",
+      "fair_alternative": "Contractor may use subcontractors with prior written approval from client.",
+      "severity_score": 45
+    },
+    {
+      "id": "emp_003",
+      "name": "Expense Reimbursement Excluded",
+      "category": "employment_status",
+      "risk_level": "medium",
+      "keywords": [
+        "no expense reimbursement",
+        "expenses at contractor's cost",
+        "responsible for own expenses",
+        "shall bear all costs",
+        "at contractor's sole expense"
+      ],
+      "plain_english": "You pay for all tools, software, travel, and other costs out of pocket.",
+      "why_risky": "If a client expects you to buy software or travel for a project, these costs can erase your profit.",
+      "fair_alternative": "Client reimburses pre-approved expenses with receipts within 30 days of submission.",
+      "severity_score": 55
+    },
+    {
+      "id": "warr_001",
+      "name": "Broad Warranty Period",
+      "category": "warranties",
+      "risk_level": "medium",
+      "keywords": [
+        "warranty period of one year",
+        "12-month warranty",
+        "24-month warranty",
+        "two year warranty",
+        "warranty for the life"
+      ],
+      "plain_english": "You're responsible for fixing bugs or issues in your work for an extended period after delivery.",
+      "why_risky": "Long warranty periods mean unpaid support work. Bugs from client-side changes can still fall on you.",
+      "fair_alternative": "Contractor warrants the work for 30 days post-delivery. Issues caused by client modifications are not covered.",
+      "severity_score": 60
+    },
+    {
+      "id": "warr_002",
+      "name": "Performance Guarantee",
+      "category": "warranties",
+      "risk_level": "high",
+      "keywords": [
+        "guarantees results",
+        "guarantee performance",
+        "guaranteed to achieve",
+        "guaranteed outcome",
+        "guarantee that the work will"
+      ],
+      "plain_english": "You're promising a specific outcome \u2014 like sales numbers or traffic \u2014 not just delivering the work.",
+      "why_risky": "You can't control external factors like market conditions, client follow-through, or platform algorithm changes.",
+      "fair_alternative": "Contractor delivers work meeting agreed specifications. No guarantee of business outcomes is expressed or implied.",
+      "severity_score": 80
+    },
+    {
+      "id": "misc_001",
+      "name": "Liquidated Damages",
+      "category": "miscellaneous",
+      "risk_level": "high",
+      "keywords": [
+        "liquidated damages",
+        "penalty of",
+        "pay a penalty",
+        "daily penalty",
+        "damages of $",
+        "penalty clause"
+      ],
+      "plain_english": "If you miss a deadline or deliverable, you automatically owe a pre-set dollar amount in penalties.",
+      "why_risky": "Delays happen. If a client is late on feedback but you're penalized for the resulting delay, this is extremely unfair.",
+      "fair_alternative": "Liquidated damages apply only to delays directly caused by contractor, not delays caused by client feedback lag or third parties.",
+      "severity_score": 82
+    },
+    {
+      "id": "misc_002",
+      "name": "Insurance Requirements",
+      "category": "miscellaneous",
+      "risk_level": "medium",
+      "keywords": [
+        "maintain insurance",
+        "professional liability insurance",
+        "errors and omissions insurance",
+        "general liability of",
+        "minimum coverage of"
+      ],
+      "plain_english": "The contract requires you to carry specific types of business insurance.",
+      "why_risky": "Some policies cost hundreds per month. Make sure you know the cost before signing.",
+      "fair_alternative": "If required, insurance requirements are reasonable (E&O $1M/$2M) and cost is factored into the project rate.",
+      "severity_score": 50
+    },
+    {
+      "id": "misc_003",
+      "name": "Non-Disclosure of Contract Existence",
+      "category": "miscellaneous",
+      "risk_level": "medium",
+      "keywords": [
+        "shall not disclose the existence",
+        "confidential that contractor is engaged",
+        "may not reveal working relationship",
+        "existence of this agreement is confidential"
+      ],
+      "plain_english": "You can't even mention that you work with this client.",
+      "why_risky": "This prevents you from listing them in your client experience, even in job applications or proposals.",
+      "fair_alternative": "Contractor may list [Client] as a reference client. Content and details of work remain confidential.",
+      "severity_score": 52
+    },
+    {
+      "id": "misc_004",
+      "name": "Force Majeure (Client-Only)",
+      "category": "miscellaneous",
+      "risk_level": "medium",
+      "keywords": [
+        "force majeure",
+        "acts of god",
+        "circumstances beyond control",
+        "client shall not be liable for delays"
+      ],
+      "plain_english": "The client can pause or cancel due to circumstances beyond their control \u2014 but the same protection may not apply to you.",
+      "why_risky": "If force majeure is one-sided, you could be penalized for delays that the client is excused from.",
+      "fair_alternative": "Force majeure protections apply equally to both parties.",
+      "severity_score": 48
+    },
+    {
+      "id": "misc_005",
+      "name": "Entire Agreement Clause (Overrides Prior Discussions)",
+      "category": "miscellaneous",
+      "risk_level": "low",
+      "keywords": [
+        "entire agreement",
+        "supersedes all prior",
+        "merges all prior",
+        "all prior representations",
+        "entire understanding"
+      ],
+      "plain_english": "This contract overrides everything previously agreed verbally or in emails.",
+      "why_risky": "If the client made promises during negotiation that aren't in this contract, those promises are now void.",
+      "fair_alternative": "Review the contract carefully to ensure all verbal agreements are documented before signing.",
+      "severity_score": 35
+    },
+    {
+      "id": "misc_006",
+      "name": "Waiver of Rights on Non-Enforcement",
+      "category": "miscellaneous",
+      "risk_level": "low",
+      "keywords": [
+        "failure to enforce",
+        "waiver by conduct",
+        "shall not constitute a waiver",
+        "delay in enforcing"
+      ],
+      "plain_english": "If either party doesn't enforce a rule once, they don't lose the right to enforce it later.",
+      "why_risky": "Generally protective \u2014 but check that this doesn't apply one-sidedly to the client only.",
+      "fair_alternative": "Waiver clauses should be mutual.",
+      "severity_score": 20
+    },
+    {
+      "id": "misc_007",
+      "name": "Right of First Refusal",
+      "category": "miscellaneous",
+      "risk_level": "medium",
+      "keywords": [
+        "right of first refusal",
+        "first right to match",
+        "must offer client first",
+        "right to match any offer"
+      ],
+      "plain_english": "Before you take future work with anyone else, you have to offer it to this client first.",
+      "why_risky": "This limits your ability to take new clients freely and creates an ongoing obligation after the contract ends.",
+      "fair_alternative": "Remove entirely, or limit to a 30-day right of first refusal for identical project scope.",
+      "severity_score": 55
+    },
+    {
+      "id": "misc_008",
+      "name": "Background Check / Credit Check Required",
+      "category": "miscellaneous",
+      "risk_level": "low",
+      "keywords": [
+        "background check",
+        "credit check",
+        "criminal background",
+        "reference check required"
+      ],
+      "plain_english": "The client requires a background or credit check before work begins.",
+      "why_risky": "Understand what they're checking and who has access to that information.",
+      "fair_alternative": "Background check scope and data handling should be clearly defined and mutually agreed.",
+      "severity_score": 30
+    },
+    {
+      "id": "misc_009",
+      "name": "Perpetual License (Client Use)",
+      "category": "miscellaneous",
+      "risk_level": "medium",
+      "keywords": [
+        "perpetual license",
+        "irrevocable license",
+        "perpetual irrevocable",
+        "worldwide perpetual"
+      ],
+      "plain_english": "The client gets the right to use your work forever in any way they want.",
+      "why_risky": "Combined with a low project fee, a perpetual license means they can resell your work indefinitely with no additional payment.",
+      "fair_alternative": "License is limited to the client's own internal use. Resale or sublicensing requires separate agreement.",
+      "severity_score": 58
+    },
+    {
+      "id": "misc_010",
+      "name": "No Governing Contract Version",
+      "category": "miscellaneous",
+      "risk_level": "low",
+      "keywords": [
+        "most recent version",
+        "current version governs",
+        "version in effect at time of"
+      ],
+      "plain_english": "The contract version that applies is the most recent one \u2014 even if it changes after you sign.",
+      "why_risky": "Combined with a unilateral amendment clause, this is extremely dangerous.",
+      "fair_alternative": "The version of this agreement signed by both parties on [date] is the governing version.",
+      "severity_score": 42
+    }
+  ],
+  "risk_levels": {
+    "high": {
+      "color": "#FF4444",
+      "label": "High Risk",
+      "description": "Stop and review before signing. Consider negotiating or walking away."
+    },
+    "medium": {
+      "color": "#FFA500",
+      "label": "Caution",
+      "description": "Negotiate if possible. Understand what you're agreeing to."
+    },
+    "low": {
+      "color": "#4CAF50",
+      "label": "Low Risk",
+      "description": "Worth knowing about, but unlikely to cause serious harm."
+    }
+  },
+  "categories": {
+    "intellectual_property": "IP & Ownership",
+    "payment": "Payment Terms",
+    "competition": "Non-Compete & Exclusivity",
+    "liability": "Liability",
+    "confidentiality": "Confidentiality & NDA",
+    "contract_control": "Contract Control",
+    "dispute_resolution": "Dispute Resolution",
+    "scope": "Scope & Deliverables",
+    "employment_status": "Employment Status",
+    "warranties": "Warranties & Guarantees",
+    "miscellaneous": "Other Risks"
+  }
+}

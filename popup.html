@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contract Clause Highlighter</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      width: 280px;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      padding: 20px;
+    }
+
+    .logo {
+      text-align: center;
+      font-size: 28px;
+      margin-bottom: 6px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: #e0e0e0;
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      text-align: center;
+      font-size: 11px;
+      color: #666;
+      margin-bottom: 20px;
+    }
+
+    #scan-btn {
+      width: 100%;
+      padding: 12px;
+      background: linear-gradient(135deg, #0f3460, #1a4a8a);
+      color: #fff;
+      border: none;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: opacity 0.2s;
+      letter-spacing: 0.3px;
+    }
+
+    #scan-btn:hover { opacity: 0.9; }
+    #scan-btn:active { transform: scale(0.98); }
+
+    #status {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 12px;
+      color: #888;
+      min-height: 18px;
+    }
+
+    .divider {
+      border: none;
+      border-top: 1px solid #0f3460;
+      margin: 16px 0;
+    }
+
+    .how-it-works {
+      font-size: 11px;
+      color: #666;
+    }
+
+    .how-it-works p {
+      font-weight: 600;
+      color: #888;
+      margin-bottom: 8px;
+    }
+
+    .how-it-works ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .how-it-works li::before {
+      margin-right: 6px;
+    }
+
+    .dot-high { color: #FF4444; }
+    .dot-med  { color: #FFA500; }
+    .dot-low  { color: #4CAF50; }
+
+    .footer {
+      margin-top: 16px;
+      text-align: center;
+      font-size: 10px;
+      color: #444;
+    }
+  </style>
+</head>
+<body>
+  <div class="logo">⚖️</div>
+  <h1>Contract Clause Highlighter</h1>
+  <p class="tagline">Never sign a bad contract again.</p>
+
+  <button id="scan-btn">🔍 Scan This Page</button>
+  <p id="status">Open a contract and click Scan.</p>
+
+  <hr class="divider" />
+
+  <div class="how-it-works">
+    <p>How highlights work:</p>
+    <ul>
+      <li><span class="dot-high">🔴</span> High risk — review before signing</li>
+      <li><span class="dot-med">🟡</span> Caution — negotiate if possible</li>
+      <li><span class="dot-low">🟢</span> Low risk — worth knowing</li>
+    </ul>
+  </div>
+
+  <p class="footer">Contract Clause Highlighter v1.0</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>

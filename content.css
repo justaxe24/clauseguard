@@ -1,0 +1,235 @@
+/* Contract Clause Highlighter - Sidebar & Highlight Styles */
+
+#cch-sidebar {
+  position: fixed;
+  top: 0;
+  right: -420px;
+  width: 400px;
+  height: 100vh;
+  background: #1a1a2e;
+  color: #e0e0e0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  font-size: 13px;
+  z-index: 2147483647;
+  box-shadow: -4px 0 24px rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  transition: right 0.3s ease;
+  overflow: hidden;
+}
+
+#cch-sidebar.cch-open {
+  right: 0;
+}
+
+/* Header */
+#cch-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  flex-shrink: 0;
+}
+
+#cch-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #e0e0e0;
+  letter-spacing: 0.3px;
+}
+
+#cch-header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+#cch-rescan, #cch-close {
+  background: #0f3460;
+  border: none;
+  color: #e0e0e0;
+  padding: 5px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: background 0.2s;
+}
+
+#cch-rescan:hover { background: #1a4a8a; }
+#cch-close:hover { background: #c0392b; }
+
+/* Summary */
+#cch-summary {
+  padding: 16px 20px;
+  background: #16213e;
+  border-bottom: 1px solid #0f3460;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.cch-score-ring {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 4px solid;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.cch-score-high { border-color: #FF4444; }
+.cch-score-medium { border-color: #FFA500; }
+.cch-score-low { border-color: #4CAF50; }
+
+.cch-score-num {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.cch-score-high .cch-score-num { color: #FF4444; }
+.cch-score-medium .cch-score-num { color: #FFA500; }
+.cch-score-low .cch-score-num { color: #4CAF50; }
+
+.cch-score-label {
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #888;
+}
+
+.cch-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.cch-badge {
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cch-badge-high { background: rgba(255,68,68,0.2); color: #FF4444; }
+.cch-badge-medium { background: rgba(255,165,0,0.2); color: #FFA500; }
+.cch-badge-low { background: rgba(76,175,80,0.2); color: #4CAF50; }
+
+.cch-clean {
+  color: #4CAF50;
+  font-weight: 600;
+  text-align: center;
+  margin: 0;
+}
+
+/* Results list */
+#cch-results {
+  overflow-y: auto;
+  flex: 1;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#cch-results::-webkit-scrollbar { width: 4px; }
+#cch-results::-webkit-scrollbar-track { background: #1a1a2e; }
+#cch-results::-webkit-scrollbar-thumb { background: #0f3460; border-radius: 4px; }
+
+/* Clause cards */
+.cch-item {
+  background: #16213e;
+  border-radius: 8px;
+  border-left: 3px solid;
+  overflow: hidden;
+}
+
+.cch-item-high { border-left-color: #FF4444; }
+.cch-item-medium { border-left-color: #FFA500; }
+.cch-item-low { border-left-color: #4CAF50; }
+
+.cch-item-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: rgba(255,255,255,0.03);
+}
+
+.cch-risk-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.cch-dot-high { background: #FF4444; }
+.cch-dot-medium { background: #FFA500; }
+.cch-dot-low { background: #4CAF50; }
+
+.cch-item-header strong {
+  flex: 1;
+  font-size: 12px;
+  color: #e0e0e0;
+}
+
+.cch-severity {
+  font-size: 10px;
+  color: #666;
+}
+
+.cch-item-body {
+  padding: 10px 14px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cch-plain, .cch-risky {
+  margin: 0;
+  line-height: 1.5;
+  color: #bbb;
+  font-size: 12px;
+}
+
+.cch-plain strong, .cch-risky strong {
+  color: #e0e0e0;
+}
+
+.cch-alternative {
+  background: rgba(76,175,80,0.08);
+  border: 1px solid rgba(76,175,80,0.2);
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin-top: 4px;
+}
+
+.cch-alternative strong {
+  color: #4CAF50;
+  font-size: 11px;
+}
+
+.cch-alternative p {
+  margin: 4px 0 0;
+  font-size: 11px;
+  color: #bbb;
+  line-height: 1.5;
+}
+
+.cch-keyword-tag {
+  display: inline-block;
+  margin-top: 4px;
+  padding: 2px 8px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 4px;
+  font-size: 10px;
+  color: #666;
+  font-style: italic;
+}
